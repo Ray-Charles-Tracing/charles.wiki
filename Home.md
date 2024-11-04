@@ -4,4 +4,4 @@ Here you'll discover all the features and the usefull link of this project.
 
 Charles is a ray tracer programme using c++. Let introduce this project with some render image that you can make with it.
 
-![image](/images/render_1)
+![image](/images/render_1.png)
